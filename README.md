@@ -1,6 +1,6 @@
 # TniKey
 
-<img width="362" height="194" alt="image" src="https://github.com/user-attachments/assets/9b25cdb9-1fc7-4865-b961-e690eaa5476a" />
+<img width="543" height="291" alt="image" src="https://github.com/user-attachments/assets/9b25cdb9-1fc7-4865-b961-e690eaa5476a" />
 
 Bộ gõ tiếng Việt cho Windows, nhẹ, nhanh và gõ êm cả khi bạn gõ rất nhanh.
 
