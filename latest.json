@@ -1,0 +1,9 @@
+{
+    "version":  "4.11",
+    "name":  "Carrier Pigeon",
+    "date":  "18.12.26",
+    "url":  "https://github.com/CanaryVerse/TniKey-Release/releases/download/v4.11/TniKey.exe",
+    "sha256":  "378e74693893025f8f7594ac8581a4e51db5c80a339ef14add3f926931734b74",
+    "size":  2170368,
+    "notes":  "- Kiểm tra cập nhật: có bản mới thì nút đổi thành chữ xanh Update: 4.11 Carrier Pigeon, bấm vào là tải luôn (Updating 4.11: 12%), tải xong tự thay exe và mở lại. Cài đặt, bảng gõ tắt giữ nguyên.\n- File tải về được kiểm tra dung lượng và mã SHA-256 trước khi thay. Lỗi thì giữ bản cũ, nút đổi chữ đỏ, bấm để thử lại.\n- Tự cập nhật (mặc định bật): kiểm tra mỗi 6 tiếng, kể cả khi TniKey chạy ở khay nhiều ngày. Có bản mới thì báo ở khay và hiện thêm dòng Update trong menu khay, không bật cửa sổ.\n- Bấm dồn nút cập nhật trong 10 giây chỉ tính một lần.\n- Sửa so phiên bản: 4.10 giờ được coi là mới hơn 4.9."
+}
