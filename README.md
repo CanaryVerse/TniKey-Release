@@ -10,7 +10,7 @@ Nhẹ, tự học lỗi gõ sai, tải về mở lên là dùng được ngay.
 
 Chỉ một file exe, không cần cài đặt.
 
-## Ba thứ dùng hằng ngày
+## Tính năng chính
 
 ### Sửa lỗi chính tả
 
@@ -24,7 +24,7 @@ Gõ nhầm phím, thừa phím hay đảo phím, cứ bấm cách là TniKey đ�
 
 Lỗi nào bạn hay mắc, TniKey học dần rồi tự sửa giúp. Sửa không đúng ý thì bấm Backspace ngay để lấy lại chữ vừa gõ.
 
-### Dịch ngay tại chỗ
+### Dịch
 
 Bôi đen một đoạn rồi bấm ``Alt + ` ``, bản dịch hiện ra để chọn, khỏi mở trình duyệt. Dịch được Việt, Anh, Trung, Nhật, Hàn và vài thứ tiếng khác.
 
@@ -32,9 +32,9 @@ Cần có mạng và mặc định đang tắt, bật ở Tuỳ chỉnh tiên đ
 
 ### Gõ tắt
 
-Gõ vài chữ, ra cả câu: `ko` thành không, `sdt` thành số điện thoại của bạn. Bảng gõ tắt do bạn tự đặt. Nội dung dài nhiều dòng như chữ ký, mẫu trả lời khách cũng được. Quên viết tắt thì gõ 2 ký tự đầu là có gợi ý.
+Ví dụ `ko` thành không, `sdt` thành số điện thoại của bạn. Bảng gõ tắt do bạn tự đặt. Nội dung dài nhiều dòng như chữ ký, mẫu trả lời khách cũng được. Quên viết tắt thì gõ 2 ký tự đầu là có gợi ý.
 
-## Còn gì nữa
+## Tính năng khác
 
 - **Gõ không trễ, không đúp chữ.** Mỗi phím được xử lý ngay lập tức, cả cụm chữ gửi đi một lần, nên gõ nhanh cũng không bị lỗi kiểu "nhuư".
 - **Engine tự viết từ đầu.** Phần tách dấu, đặt dấu, khôi phục tiếng Anh do tác giả tự viết, không dùng mã nguồn của bộ gõ khác.
@@ -45,7 +45,7 @@ Gõ vài chữ, ra cả câu: `ko` thành không, `sdt` thành số điện tho�
 
 Hỗ trợ kiểu gõ VNI, Telex và kiểu gõ tự đặt. Có giao diện sáng và tối.
 
-## Hành trình
+## Lịch sử
 
 - **Tết 2024:** bản đầu tiên viết bằng Python.
 - **03.2024:** chuyển sang AutoHotkey, gõ mượt hơn hẳn.
