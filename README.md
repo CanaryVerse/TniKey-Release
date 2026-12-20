@@ -25,7 +25,7 @@ Tự sửa từ gõ nhầm phím, thừa phím hoặc đảo phím khi bấm ph�
 | Telex | `xinchaof` | xin chào |
 
 - Tự học lỗi gõ sai lặp lại nhiều lần và sửa ở những lần sau.
-- Bấm Backspace ngay sau khi sửa để khôi phục chữ đã gõ.
+- Bấm Backspace ngay sau khi sửa để khôi phục chữ đã sửa tự động.
 
 ### Dịch
 
