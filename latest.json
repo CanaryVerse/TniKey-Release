@@ -3,7 +3,7 @@
     "name":  "Apprentice",
     "date":  "20.12.26",
     "url":  "https://github.com/CanaryVerse/TniKey-Release/releases/download/v4.14/TniKey.exe",
-    "sha256":  "59aac603cd28cae6e28736bb40a6285efce2eacd594058ed6e16672e681de05b",
-    "size":  2995200,
+    "sha256":  "c40a7e1710c51f594127153dc1f338a70a4d37b9de8c200f08b97ed01cef1f2c",
+    "size":  2998784,
     "notes":  "- Sửa Typo nay biết học theo bạn. Bạn gõ sai, tự xoá rồi gõ lại đúng 3 lần (chỉnh được) thì từ lần sau TniKey tự sửa lỗi đó. Xoá bằng Backspace hay Ctrl+Backspace đều được.\n- Chỉ học khi chữ gõ sai không phải từ thật, nên đổi ý giữa hai từ (cho thành chi) không bị học nhầm.\n- Không thích một từ đã học? Bấm Backspace ngay sau khi nó sửa rồi gõ tiếp, đủ 2 lần thì TniKey giữ nguyên từ đó. Đổi ý thì cứ tự sửa lại 3 lần, TniKey lại học.\n- Nút ... cạnh Sửa Typo: bảng gộp cả Giữ nguyên typo và Tự sửa typo, có ô tìm nhanh. Tự thêm được cả hai loại: điền duoc964 và được thì luôn sửa, để trống ô Sửa thành thì luôn giữ nguyên typo. Có thêm ô Bản ghi tối đa (mặc định 2000).\n- Những gì đã học chỉ nằm trên máy bạn, từng cặp từ, không lưu câu và không gửi đi đâu. Ô mật khẩu của ứng dụng Windows được bỏ qua.\n- Từ bạn tự thêm vào bảng (Luôn luôn) thì không tự đổi, chỉ đổi khi bạn sửa trong bảng.\n- Bật Sửa Typo là dùng được ngay.\n- Menu chuột phải ở icon khay gọn hơn: các nút sửa lỗi gõ nằm trong Chính tả. Tiên đoán và các tuỳ chọn ít đổi thì bấm Cài đặt để tới đúng chỗ chỉnh.\n- Cài đặt, bảng gõ tắt và từ đã học gom vào một thư mục TniKey-data cạnh TniKey.exe, để ngoài Desktop cũng gọn. Sang máy khác thì chép cả thư mục này theo."
 }
