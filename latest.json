@@ -2,7 +2,7 @@
     "version":  "4.15",
     "name":  "Lantern",
     "date":  "21.12.26",
-    "url":  "https://github.com/CanaryVerse/TniKey-Release/releases/download/v4.15/TniKey-update.exe",
+    "url":  "https://github.com/CanaryVerse/TniKey-Release/releases/download/v4.15/TniKey.exe",
     "sha256":  "6bdbb0b1704df5113be7c16f0b978df08013a6e103170e89d54aa6a7665ae7a4",
     "size":  3020288,
     "notes":  "- Thêm lệnh Tắt ứng dụng trong menu chuột phải ở khay: TniKey ngừng hoạt động hoàn toàn, chỉ giữ lại biểu tượng. Chọn Khởi động lại để dùng tiếp.\n- Bảng tiên đoán có thêm giao diện Rút gọn, nhỏ hơn và không cản thao tác chuột.\n- Thêm tuỳ chọn Không thấy: khi không xác định được vị trí con trỏ nhập, bảng tiên đoán hiện ở chỗ cố định, tại chuột hoặc tạm ẩn.\n- Thêm dịch online, mặc định tắt: bôi đen đoạn văn bản rồi bấm Alt+` để xem bản dịch. Văn bản chỉ được gửi đi khi bấm phím tắt.\n- Online predict mặc định tắt. Sửa dấu cách và Sửa thứ tự dấu mặc định bật. Các mặc định này áp dụng cho lần cài mới.\n- Phần Nâng cao có thêm mục Ký tự đệm, dùng khi chữ bị nháy ở thanh địa chỉ trình duyệt.\n- Nhả phím kẹt áp dụng cho mọi phím đang bị giữ, không chỉ Ctrl, Alt, Shift, Win.\n- Sửa Typo kiểu Telex nhận thêm lỗi nhầm ng và ngh: ngieeng thành nghiêng.\n- Khôi phục mặc định lưu cài đặt cũ vào thư mục con backup của TniKey-data.\n- Sửa lỗi cập nhật báo thiếu file dù đã thử lại. Khi cập nhật thất bại, có thêm nút Tải thủ công.\n- Bảng Sửa Typo, bảng Gõ tắt, biểu tượng và các ô bị mờ hiển thị rõ ràng hơn."
