@@ -15,11 +15,14 @@ Chỉ một file exe, không cần cài đặt.
 
 Tự sửa từ gõ nhầm phím, thừa phím hoặc đảo phím khi bấm phím cách. Bật tại Cài đặt chung, ô Sửa Typo.
 
-| Gõ (VNI) | Kết quả |
-|---|---|
-| `ngie6ng` | nghiêng |
-| `duoc864` | được |
-| `cam3on7` | cảm ơn |
+| Kiểu gõ | Gõ | Kết quả |
+|---|---|---|
+| VNI | `ngie6ng` | nghiêng |
+| VNI | `duoc864` | được |
+| VNI | `cam3on7` | cảm ơn |
+| Telex | `ngieengf` | nghiềng |
+| Telex | `dduowjv` | được |
+| Telex | `camrown` | cảm ơn |
 
 - Tự học lỗi gõ sai lặp lại nhiều lần và sửa ở những lần sau.
 - Bấm Backspace ngay sau khi sửa để khôi phục chữ đã gõ.
