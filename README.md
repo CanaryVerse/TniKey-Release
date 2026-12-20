@@ -14,44 +14,49 @@ Chỉ một file exe, không cần cài đặt.
 
 ### Sửa lỗi chính tả
 
-Gõ nhầm phím, thừa phím hay đảo phím, cứ bấm cách là TniKey đưa về từ đúng. Bật ô Sửa Typo ở Cài đặt chung là dùng được.
+Tự sửa từ gõ nhầm phím, thừa phím hoặc đảo phím khi bấm phím cách. Bật tại Cài đặt chung, ô Sửa Typo.
 
-| Bạn gõ (VNI) | TniKey sửa thành |
+| Gõ (VNI) | Kết quả |
 |---|---|
 | `ngie6ng` | nghiêng |
 | `duoc864` | được |
 | `cam3on7` | cảm ơn |
 
-Lỗi nào bạn hay mắc, TniKey học dần rồi tự sửa giúp. Sửa không đúng ý thì bấm Backspace ngay để lấy lại chữ vừa gõ.
+- Tự học lỗi gõ sai lặp lại nhiều lần và sửa ở những lần sau.
+- Bấm Backspace ngay sau khi sửa để khôi phục chữ đã gõ.
 
 ### Dịch
 
-Bôi đen một đoạn rồi bấm ``Alt + ` ``, bản dịch hiện ra để chọn, khỏi mở trình duyệt. Dịch được Việt, Anh, Trung, Nhật, Hàn và vài thứ tiếng khác.
+Bôi đen văn bản và bấm ``Alt + ` `` để xem bản dịch, chọn để thay thế. Hỗ trợ tiếng Việt, Anh, Trung, Nhật, Hàn, Pháp, Đức, Tây Ban Nha, Nga, Thái.
 
-Cần có mạng và mặc định đang tắt, bật ở Tuỳ chỉnh tiên đoán. Chữ chỉ được gửi đi dịch khi bạn bấm phím tắt.
+- Cần kết nối mạng. Mặc định tắt, bật tại Tuỳ chỉnh tiên đoán.
+- Văn bản chỉ được gửi đến máy chủ dịch khi bấm phím tắt.
 
 ### Gõ tắt
 
-Ví dụ `ko` thành không, `sdt` thành số điện thoại của bạn. Bảng gõ tắt do bạn tự đặt. Nội dung dài nhiều dòng như chữ ký, mẫu trả lời khách cũng được. Quên viết tắt thì gõ 2 ký tự đầu là có gợi ý.
+Thay chữ viết tắt bằng nội dung tự đặt, ví dụ `ko` thành không.
+
+- Hỗ trợ nội dung nhiều dòng như chữ ký, thư mẫu.
+- Hiện gợi ý từ 2 ký tự đầu của chữ viết tắt.
 
 ## Tính năng khác
 
-- **Gõ không trễ, không đúp chữ.** Mỗi phím được xử lý ngay lập tức, cả cụm chữ gửi đi một lần, nên gõ nhanh cũng không bị lỗi kiểu "nhuư".
-- **Engine tự viết từ đầu.** Phần tách dấu, đặt dấu, khôi phục tiếng Anh do tác giả tự viết, không dùng mã nguồn của bộ gõ khác.
-- **Tự trả lại tiếng Anh.** Lỡ gõ chữ không phải tiếng Việt, TniKey tự trả lại chữ gốc, ví dụ pềct thành perfect.
-- **Tiên đoán.** Bảng gợi ý cụm từ hiện ngay khi gõ.
-- **Tự bật tắt theo app.** Chọn app hoặc tab nào luôn gõ tiếng Việt, app nào luôn gõ tiếng Anh.
-- **Tự cập nhật.** Có bản mới, bấm một lần là xong, cài đặt của bạn giữ nguyên.
-
-Hỗ trợ kiểu gõ VNI, Telex và kiểu gõ tự đặt. Có giao diện sáng và tối.
+- **Gõ nhanh:** không trễ phím, không lặp chữ.
+- **Khôi phục tiếng Anh:** tự trả lại chữ gốc khi từ không phải tiếng Việt, ví dụ pềct thành perfect.
+- **Tiên đoán:** gợi ý cụm từ khi gõ.
+- **Tự chuyển Việt / Anh:** đặt riêng cho từng ứng dụng hoặc tab.
+- **Cập nhật:** tự kiểm tra bản mới, cập nhật bằng một nút bấm, giữ nguyên cài đặt.
+- **Kiểu gõ:** VNI, Telex và kiểu gõ tự tạo.
+- **Giao diện:** sáng và tối.
+- **Engine:** tự phát triển, không dùng mã nguồn của bộ gõ khác.
 
 ## Lịch sử
 
-- **Tết 2024:** bản đầu tiên viết bằng Python.
-- **03.2024:** chuyển sang AutoHotkey, gõ mượt hơn hẳn.
-- **12.2026:** viết lại bằng Rust, giữ nguyên engine, nhanh và ổn định hơn.
+- **Tết 2024:** phiên bản đầu tiên, viết bằng Python.
+- **03.2024:** chuyển sang AutoHotkey.
+- **12.2026:** viết lại bằng Rust, giữ nguyên engine.
 
-Xem có gì mới trong từng bản ở mục [Releases](https://github.com/CanaryVerse/TniKey-Release/releases).
+Chi tiết từng phiên bản: [Releases](https://github.com/CanaryVerse/TniKey-Release/releases).
 
 ## Liên hệ
 
