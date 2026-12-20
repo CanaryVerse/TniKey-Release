@@ -3,7 +3,7 @@
 <img width="453" height="243" alt="image" src="https://github.com/user-attachments/assets/7691d89e-1baa-4274-8e1f-f4d88a9742e5" />
 
 
-Bộ gõ tiếng Việt cho Windows, **tự sửa lỗi chính tả, dịch ngay tại chỗ và gõ tắt**. 
+Bộ gõ tiếng Việt cho Windows, **tự sửa lỗi chính tả, dịch ngay tại chỗ và gõ tắt**.<br>
 Nhẹ, gõ nhanh không lỗi chữ, tải về mở lên là dùng được ngay.
 
 **[Tải TniKey.exe bản mới nhất](https://github.com/CanaryVerse/TniKey-Release/releases/latest/download/TniKey.exe)**
