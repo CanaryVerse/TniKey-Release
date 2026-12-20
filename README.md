@@ -1,7 +1,6 @@
 # TniKey
 
-<img width="453" height="243" alt="image" src="https://github.com/user-attachments/assets/7691d89e-1baa-4274-8e1f-f4d88a9742e5" />
-
+<img width="453" height="243" alt="image" src="https://github.com/user-attachments/assets/49a6c5c9-54bc-40a3-b0f3-5e795630a3a6" />
 
 Bộ gõ tiếng Việt cho Windows, **tự sửa lỗi chính tả, dịch ngay tại chỗ và gõ tắt**.<br>
 Nhẹ, tự học lỗi gõ sai, tải về mở lên là dùng được ngay.
