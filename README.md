@@ -3,18 +3,42 @@
 <img width="453" height="243" alt="image" src="https://github.com/user-attachments/assets/7691d89e-1baa-4274-8e1f-f4d88a9742e5" />
 
 
-Bộ gõ tiếng Việt cho Windows, nhẹ, nhanh và gõ êm cả khi bạn gõ rất nhanh.
+Bộ gõ tiếng Việt cho Windows, **tự sửa lỗi chính tả, dịch ngay tại chỗ và gõ tắt**. Nhẹ, gõ nhanh không lỗi chữ, tải về mở lên là dùng được ngay.
 
 **[Tải TniKey.exe bản mới nhất](https://github.com/CanaryVerse/TniKey-Release/releases/latest/download/TniKey.exe)**
 
-Chỉ một file exe, không cần cài đặt. Tải về, mở lên là gõ được ngay.
+Chỉ một file exe, không cần cài đặt.
 
-## Vì sao chọn TniKey
+## Ba thứ dùng hằng ngày
+
+### Sửa lỗi chính tả
+
+Gõ nhầm phím, thừa phím hay đảo phím, cứ bấm cách là TniKey đưa về từ đúng. Bật ô Sửa Typo ở Cài đặt chung là dùng được.
+
+| Bạn gõ (VNI) | TniKey sửa thành |
+|---|---|
+| `ngie6ng` | nghiêng |
+| `duoc864` | được |
+| `cam3on7` | cảm ơn |
+
+Lỗi nào bạn hay mắc, TniKey học dần rồi tự sửa giúp. Sửa không đúng ý thì bấm Backspace ngay để lấy lại chữ vừa gõ.
+
+### Dịch ngay tại chỗ
+
+Bôi đen một đoạn rồi bấm ``Alt + ` ``, bản dịch hiện ra để chọn, khỏi mở trình duyệt. Dịch được Việt, Anh, Trung, Nhật, Hàn và vài thứ tiếng khác.
+
+Cần có mạng và mặc định đang tắt, bật ở Tuỳ chỉnh tiên đoán. Chữ chỉ được gửi đi dịch khi bạn bấm phím tắt.
+
+### Gõ tắt
+
+Gõ vài chữ, ra cả câu: `ko` thành không, `sdt` thành số điện thoại của bạn. Bảng gõ tắt do bạn tự đặt. Nội dung dài nhiều dòng như chữ ký, mẫu trả lời khách cũng được. Quên viết tắt thì gõ 2 ký tự đầu là có gợi ý.
+
+## Còn gì nữa
 
 - **Gõ không trễ, không đúp chữ.** Mỗi phím được xử lý ngay lập tức, cả cụm chữ gửi đi một lần, nên gõ nhanh cũng không bị lỗi kiểu "nhuư".
 - **Engine tự viết từ đầu.** Phần tách dấu, đặt dấu, khôi phục tiếng Anh do tác giả tự viết, không dùng mã nguồn của bộ gõ khác.
 - **Tự trả lại tiếng Anh.** Lỡ gõ chữ không phải tiếng Việt, TniKey tự trả lại chữ gốc, ví dụ pềct thành perfect.
-- **Gõ tắt và tiên đoán.** Tự đặt bảng gõ tắt (ko thành không), bảng gợi ý cụm từ khi gõ.
+- **Tiên đoán.** Bảng gợi ý cụm từ hiện ngay khi gõ.
 - **Tự bật tắt theo app.** Chọn app hoặc tab nào luôn gõ tiếng Việt, app nào luôn gõ tiếng Anh.
 - **Tự cập nhật.** Có bản mới, bấm một lần là xong, cài đặt của bạn giữ nguyên.
 
