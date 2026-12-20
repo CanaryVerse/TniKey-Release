@@ -20,9 +20,9 @@ Tự sửa từ gõ nhầm phím, thừa phím hoặc đảo phím khi bấm ph�
 | VNI | `ngie6ng` | nghiêng |
 | VNI | `duoc864` | được |
 | VNI | `cam3on7` | cảm ơn |
-| Telex | `ngieengf` | nghiềng |
-| Telex | `dduowjv` | được |
-| Telex | `camrown` | cảm ơn |
+| Telex | `truwowfmg` | trường |
+| Telex | `ddieenjj` | điện |
+| Telex | `xinchaof` | xin chào |
 
 - Tự học lỗi gõ sai lặp lại nhiều lần và sửa ở những lần sau.
 - Bấm Backspace ngay sau khi sửa để khôi phục chữ đã gõ.
