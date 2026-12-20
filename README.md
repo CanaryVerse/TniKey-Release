@@ -4,7 +4,7 @@
 
 
 Bộ gõ tiếng Việt cho Windows, **tự sửa lỗi chính tả, dịch ngay tại chỗ và gõ tắt**.<br>
-Nhẹ, gõ nhanh không lỗi chữ, tải về mở lên là dùng được ngay.
+Nhẹ, tự học lỗi bạn hay gõ sai, tải về mở lên là dùng được ngay.
 
 **[Tải TniKey.exe bản mới nhất](https://github.com/CanaryVerse/TniKey-Release/releases/latest/download/TniKey.exe)**
 
