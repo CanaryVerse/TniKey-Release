@@ -13,7 +13,7 @@ Chỉ một file exe, không cần cài đặt.
 
 ### Sửa lỗi chính tả
 
-Tự sửa từ gõ nhầm phím, thừa phím hoặc đảo phím khi bấm phím cách. Bật tại Cài đặt chung, ô Sửa Typo.
+Tự sửa từ gõ nhầm phím, thừa phím hoặc đảo phím. Bật tại Cài đặt chung, ô Sửa Typo.
 
 | Kiểu gõ | Gõ | Kết quả |
 |---|---|---|
